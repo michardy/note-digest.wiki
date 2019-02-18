@@ -13,6 +13,7 @@ This page is a list of issues that have been encountered while using notedigest 
 1. Scanning is too hard
     * Build a color calibration system
     * Get scanning to work on a phone
+        - How does this work? Is there a server? Where?
 2. Input requirements are too strict. This one may be hard to fix.  The strict heading requirement helps ensure I can find things in my notes.  
     * Allow editing in new sections
 3. It is impossible to have more than notebook.
