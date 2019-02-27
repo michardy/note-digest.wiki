@@ -8,6 +8,7 @@ This page is a list of issues that have been encountered while using notedigest 
 4. There is no way to append to a chapter without deleting the entire notebook and reprocessing the entire notebook. (The situation would be worse if you wanted to insert into the middle of the notebook because you would have to re arrange the input images. Range selectors might make this easier)
 5. There is no way to correct Notedigest output short of updating Notedigest or photoshoping the input images and reprocessing the entire notebook.  It might also be nice to be able to promote or demote headers.
 6. Old notebooks and old notebook pages are not updated with newer features.
+7. Definitions cannot span two or more pages.
 
 ## Solutions
 1. Scanning is too hard
